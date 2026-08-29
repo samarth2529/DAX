@@ -1,0 +1,23 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.env
+.venv/
+ENV/
+env.bak/
+venv.bak/
+node_modules/
+.DS_Store
+
+# Large model files and binaries
+*.onnx
+*.bin
+*.zip
+*.dll
+*.so
+*.dylib
+*.db
